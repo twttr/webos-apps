@@ -1,0 +1,56 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 2,
+    "maxPage": 1,
+    "itemsTotal": 2
+  },
+  "packages": [
+    {
+      "id": "com.kpapp.wrapper",
+      "title": "KinoPub App",
+      "iconUri": "https://twttr.github.io/kinopub-homebrew/apps/com.kpapp.wrapper/icon.png",
+      "manifest": {
+        "id": "com.kpapp.wrapper",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "KinoPub App",
+        "appDescription": "Iframe wrapper for kpapp.link with TV remote support",
+        "iconUri": "https://twttr.github.io/kinopub-homebrew/apps/com.kpapp.wrapper/largeIcon.png",
+        "sourceUrl": "https://github.com/twttr/kpapp-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://twttr.github.io/kinopub-homebrew/apps/com.kpapp.wrapper/com.kpapp.wrapper_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "eef82d9bbe25b8640cb5886456d1c063da2fd1c156b9cd08acc86c1db54f15f7"
+        },
+        "ipkSize": 99318
+      },
+      "pool": "main",
+      "shortDescription": "KinoPub App iframe wrapper optimized for webOS TVs",
+      "fullDescriptionUrl": "https://twttr.github.io/kinopub-homebrew/apps/com.kpapp.wrapper/index.html"
+    },
+    {
+      "id": "com.kptw.app",
+      "title": "KinoPub TW",
+      "iconUri": "https://twttr.github.io/kinopub-homebrew/apps/com.kptw.app/icon.png",
+      "manifest": {
+        "id": "com.kptw.app",
+        "version": "0.1.0",
+        "type": "web",
+        "title": "KinoPub TW",
+        "appDescription": "Self-hosted KinoPub streaming app for webOS TVs",
+        "iconUri": "https://twttr.github.io/kinopub-homebrew/apps/com.kptw.app/largeIcon.png",
+        "sourceUrl": "https://github.com/twttr/kptw-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://twttr.github.io/kinopub-homebrew/apps/com.kptw.app/com.kptw.app_0.1.0_all.ipk",
+        "ipkHash": {
+          "sha256": "1e8cf2d28abf3d26e775513360b2a28cae5afc55f03c0dbdce51656d7b614136"
+        },
+        "ipkSize": 312000
+      },
+      "pool": "main",
+      "shortDescription": "Custom self-hosted KinoPub with configurable API endpoints",
+      "fullDescriptionUrl": "https://twttr.github.io/kinopub-homebrew/apps/com.kptw.app/index.html"
+    }
+  ]
+}

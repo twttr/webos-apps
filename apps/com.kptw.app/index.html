@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPTW - Full Description</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5em;
+        }
+        .header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 1.2em;
+        }
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #667eea;
+            margin-top: 0;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .features {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .requirements {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            border-radius: 4px;
+        }
+        .installation {
+            background: #d1ecf1;
+            padding: 15px;
+            border-left: 4px solid #17a2b8;
+            border-radius: 4px;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        .warning {
+            background: #f8d7da;
+            padding: 15px;
+            border-left: 4px solid #dc3545;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+        .info {
+            background: #d4edda;
+            padding: 15px;
+            border-left: 4px solid #28a745;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎬 KPTW</h1>
+        <p>Self-hosted streaming app for webOS TVs</p>
+    </div>
+
+    <div class="section">
+        <h2>📖 About</h2>
+        <p>
+            KPTW is a modified, self-hosted version of the KinoPub streaming application
+            specifically designed for LG webOS Smart TVs. This custom build allows you to:
+        </p>
+        <ul class="features">
+            <li>Host the application on your own server or domain</li>
+            <li>Configure API endpoints according to your needs</li>
+            <li>Disable analytics and tracking</li>
+            <li>Customize app behavior through configuration</li>
+            <li>Support for new API infrastructure (api.srvkp.com)</li>
+            <li>Full remote control navigation optimized for TV</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>⚡ Features</h2>
+        <ul class="features">
+            <li><strong>Configurable API Endpoints</strong> - Switch between API servers</li>
+            <li><strong>Proxy Support</strong> - Built-in CORS and API proxying</li>
+            <li><strong>HLS Streaming</strong> - High-quality video playback</li>
+            <li><strong>Subtitle Support</strong> - Multiple subtitle formats</li>
+            <li><strong>Bookmarks Sync</strong> - Continue watching across sessions</li>
+            <li><strong>Search & Discovery</strong> - Browse extensive content library</li>
+            <li><strong>Privacy Focused</strong> - No tracking by default</li>
+            <li><strong>Open Source</strong> - Fully transparent and customizable</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>💻 System Requirements</h2>
+        <div class="requirements">
+            <ul>
+                <li><strong>Device:</strong> LG Smart TV with webOS 3.0 or later</li>
+                <li><strong>Internet:</strong> Stable broadband connection (5+ Mbps for HD)</li>
+                <li><strong>Account:</strong> Active KinoPub subscription</li>
+                <li><strong>Optional:</strong> webOS Developer Mode for advanced features</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📥 Installation</h2>
+
+        <div class="installation">
+            <h3>Method 1: Via webOS Homebrew (Easiest)</h3>
+            <ol>
+                <li>Install <strong>Homebrew Channel</strong> on your TV</li>
+                <li>Open Homebrew Channel</li>
+                <li>Go to <strong>Settings</strong> → <strong>Add Repository</strong></li>
+                <li>Enter repository URL (provided in Homebrew)</li>
+                <li>Find "KPTW" and click <strong>Install</strong></li>
+                <li>Launch from TV app launcher</li>
+            </ol>
+        </div>
+
+        <div class="info">
+            <h3>Method 2: Manual Installation</h3>
+            <ol>
+                <li>Download IPK file from repository</li>
+                <li>Enable Developer Mode on TV</li>
+                <li>Install webOS CLI tools: <code>npm install -g @webos-tools/cli</code></li>
+                <li>Add TV device: <code>ares-setup-device</code></li>
+                <li>Install IPK: <code>ares-install --device TV kinopub-custom.ipk</code></li>
+                <li>Launch: <code>ares-launch --device TV kptw</code></li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>⚙️ Configuration</h2>
+        <p>
+            The app loads configuration from <code>config.js</code>. You can customize:
+        </p>
+        <ul>
+            <li><strong>API Endpoints:</strong> Main and alternative API servers</li>
+            <li><strong>Proxy Settings:</strong> Enable/disable proxy routing</li>
+            <li><strong>CDN URLs:</strong> Image and video content delivery</li>
+            <li><strong>Analytics:</strong> Enable or disable tracking</li>
+            <li><strong>Debug Mode:</strong> Console logging for troubleshooting</li>
+        </ul>
+
+        <div class="warning">
+            <strong>⚠️ Note:</strong> Default installation uses hosted configuration.
+            For self-hosting, you'll need to deploy the app to your own server.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🔧 Troubleshooting</h2>
+
+        <h3>Black screen on launch</h3>
+        <ul>
+            <li>Check internet connection</li>
+            <li>Verify TV has correct date/time (for SSL)</li>
+            <li>Check TV logs: <code>ares-log --device TV -f</code></li>
+        </ul>
+
+        <h3>Videos won't play</h3>
+        <ul>
+            <li>Verify active KinoPub subscription</li>
+            <li>Check authentication (may need to re-login)</li>
+            <li>Test network speed (minimum 5 Mbps)</li>
+        </ul>
+
+        <h3>Remote control not working</h3>
+        <ul>
+            <li>Restart the app</li>
+            <li>Check if webOS is up to date</li>
+            <li>Try reinstalling the app</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📚 Resources</h2>
+        <ul>
+            <li><a href="https://github.com/yourusername/kptw-webos">GitHub Repository</a></li>
+            <li><a href="https://github.com/yourusername/kptw-webos/blob/develop/README.md">Documentation</a></li>
+            <li><a href="https://github.com/yourusername/kptw-webos/issues">Report Issues</a></li>
+            <li><a href="https://github.com/yourusername/kptw-webos/blob/develop/docs/API.md">API Documentation</a></li>
+            <li><a href="https://kino.pub">KinoPub Official Site</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📜 License & Credits</h2>
+        <p>
+            This is a custom, self-hosted implementation for personal use.
+            Original KinoPub service and content are property of their respective owners.
+        </p>
+        <p>
+            <strong>Version:</strong> 0.1.0<br>
+            <strong>Type:</strong> Web Application<br>
+            <strong>Platform:</strong> LG webOS 3.0+<br>
+            <strong>Root Required:</strong> No
+        </p>
+    </div>
+
+    <div class="info" style="margin-top: 30px; text-align: center;">
+        <p><strong>Enjoy streaming! 📺🍿</strong></p>
+        <p>For support and updates, visit the GitHub repository.</p>
+    </div>
+</body>
+</html>
