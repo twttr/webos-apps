@@ -3,7 +3,7 @@
 /**
  * Universal Homebrew Manifest Generator
  *
- * Scans all apps in apps/ folder and generates manifest.json
+ * Scans all apps in apps/ folder and generates index.html (manifest)
  */
 
 const fs = require('fs');
@@ -14,7 +14,7 @@ const path = require('path');
 const CONFIG = {
   repoUrl: process.env.REPO_URL || 'https://twttr.github.io/kinopub-homebrew',
   appsDir: path.join(__dirname, '../apps'),
-  manifestPath: path.join(__dirname, '../manifest.json')
+  manifestPath: path.join(__dirname, '../index.html')
 };
 
 console.log('🔧 Universal webOS Homebrew Manifest Generator\n');
@@ -138,7 +138,7 @@ packages.forEach(pkg => {
 });
 console.log('');
 console.log('💡 Next steps:');
-console.log('   1. Review manifest: cat manifest.json');
+console.log('   1. Review manifest: cat index.html');
 console.log('   2. Commit and push to GitHub');
 console.log('   3. Enable GitHub Pages');
-console.log(`   4. Add to Homebrew: ${CONFIG.repoUrl}/manifest.json\n`);
+console.log(`   4. Add to Homebrew: ${CONFIG.repoUrl}/\n`);

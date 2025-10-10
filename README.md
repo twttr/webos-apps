@@ -21,10 +21,11 @@ Iframe wrapper for kpapp.link optimized for webOS TVs with TV remote support.
 ### Installation
 
 1. Install **Homebrew Channel** on your LG webOS TV
-2. In Homebrew Channel, add this repository:
+2. In Homebrew Channel, add this repository URL:
    ```
    https://twttr.github.io/kinopub-homebrew/
    ```
+   (Root URL serves the manifest directly)
 3. Browse available apps and click Install
 
 ### Requirements
@@ -39,7 +40,7 @@ Iframe wrapper for kpapp.link optimized for webOS TVs with TV remote support.
 
 ```
 kinopub-homebrew/
-├── manifest.json              # Root manifest (auto-generated)
+├── index.html                 # Manifest JSON (auto-generated)
 ├── apps/
 │   ├── com.kptw.app/         # KPTW app assets
 │   │   ├── com.kptw.app_0.1.0_all.ipk
@@ -122,7 +123,7 @@ This will:
 - Scan all directories in `apps/`
 - Find IPK files and extract version info
 - Calculate SHA256 hashes and file sizes
-- Generate complete manifest.json at root
+- Generate complete index.html (manifest) at root
 
 ### Environment Variables
 
@@ -154,6 +155,6 @@ MIT
 
 ## 🔗 Links
 
-- **Homebrew Channel:** Add `https://twttr.github.io/kinopub-homebrew/`
+- **Add to Homebrew Channel:** `https://twttr.github.io/kinopub-homebrew/`
 - **KPTW Source:** [github.com/twttr/kptw-webos](https://github.com/twttr/kptw-webos)
 - **KPAPP Source:** [github.com/twttr/kpapp-webos](https://github.com/twttr/kpapp-webos)
