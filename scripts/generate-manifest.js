@@ -77,6 +77,10 @@ for (const appId of appDirs) {
     title = 'KinoPub App';
     shortDescription = 'KinoPub App iframe wrapper optimized for webOS TVs';
     appDescription = 'Iframe wrapper for kpapp.link with TV remote support';
+  } else if (appId === 'com.kinopub.native') {
+    title = 'KinoPub Native';
+    shortDescription = 'Modern Netflix-like KinoPub app built with Enact + Sandstone';
+    appDescription = 'Native KinoPub streaming app optimized for webOS TVs with modern UI';
   } else {
     title = appId;
     shortDescription = `App: ${appId}`;
