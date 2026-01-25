@@ -67,24 +67,18 @@ for (const appId of appDirs) {
   console.log(`  📌 Version: ${version}`);
 
   // Determine title and description based on app ID
-  let title, shortDescription, appDescription;
+  let title, shortDescription, appDescription, sourceUrl;
 
-  if (appId === 'com.kptw.app') {
-    title = 'KinoPub TW';
-    shortDescription = 'Custom self-hosted KinoPub with configurable API endpoints';
-    appDescription = 'Self-hosted KinoPub streaming app for webOS TVs';
-  } else if (appId === 'com.kpapp.wrapper') {
-    title = 'KinoPub App';
-    shortDescription = 'KinoPub App iframe wrapper optimized for webOS TVs';
-    appDescription = 'Iframe wrapper for kpapp.link with TV remote support';
-  } else if (appId === 'com.kinopub.native') {
-    title = 'KinoPub Native';
-    shortDescription = 'Modern Netflix-like KinoPub app built with Enact + Sandstone';
-    appDescription = 'Native KinoPub streaming app optimized for webOS TVs with modern UI';
+  if (appId === 'com.kpuppy.app') {
+    title = 'KPuppy';
+    shortDescription = 'Lightweight KinoPub client for webOS TV';
+    appDescription = 'Fast and minimal KinoPub streaming app for webOS TVs';
+    sourceUrl = 'https://github.com/twttr/kpuppy';
   } else {
     title = appId;
     shortDescription = `App: ${appId}`;
     appDescription = `webOS application: ${appId}`;
+    sourceUrl = `https://github.com/twttr/${appId}`;
   }
 
   console.log(`  📝 Title: ${title}`);
@@ -101,7 +95,7 @@ for (const appId of appDirs) {
       title: title,
       appDescription: appDescription,
       iconUri: `${CONFIG.repoUrl}/apps/${appId}/largeIcon.png`,
-      sourceUrl: `https://github.com/twttr/${appId.replace('com.', '').replace('.app', '').replace('.wrapper', '')}-webos`,
+      sourceUrl: sourceUrl,
       rootRequired: false,
       ipkUrl: `${CONFIG.repoUrl}/apps/${appId}/${ipkFile}`,
       ipkHash: {
