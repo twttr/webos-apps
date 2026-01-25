@@ -12,7 +12,7 @@ const path = require('path');
 
 // Configuration
 const CONFIG = {
-  repoUrl: process.env.REPO_URL || 'https://twttr.github.io/kinopub-homebrew',
+  repoUrl: process.env.REPO_URL || 'https://twttr.github.io/webos-apps',
   appsDir: path.join(__dirname, '../apps'),
   manifestPath: path.join(__dirname, '../index.html')
 };
