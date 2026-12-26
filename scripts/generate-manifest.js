@@ -71,8 +71,8 @@ for (const appId of appDirs) {
 
   if (appId === 'com.kpuppy.app') {
     title = 'KPuppy';
-    shortDescription = 'A fast, native KinoPub client';
-    appDescription = 'A fast, native KinoPub client for LG TVs: films, series and live TV, up to 4K HDR';
+    shortDescription = 'A fast, native client for online cinemas';
+    appDescription = 'A fast, native client for online cinemas on LG TVs: films, series and live TV, up to 4K HDR';
     type = 'native'; // since 1.0.0
     sourceUrl = 'https://github.com/twttr/kpuppy';
   } else {
