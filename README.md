@@ -5,7 +5,7 @@ Homebrew repository for LG webOS Smart TVs.
 ## Apps
 
 ### KPuppy (`com.kpuppy.app`)
-Lightweight KinoPub client for webOS TV.
+A fast, native client for online cinemas on LG TVs.
 - **Source:** [github.com/twttr/kpuppy](https://github.com/twttr/kpuppy)
 
 ## Installation
