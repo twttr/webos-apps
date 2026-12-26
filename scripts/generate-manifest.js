@@ -67,12 +67,13 @@ for (const appId of appDirs) {
   console.log(`  📌 Version: ${version}`);
 
   // Determine title and description based on app ID
-  let title, shortDescription, appDescription, sourceUrl;
+  let title, shortDescription, appDescription, sourceUrl, type = 'web';
 
   if (appId === 'com.kpuppy.app') {
     title = 'KPuppy';
     shortDescription = 'Lightweight KinoPub client for webOS TV';
     appDescription = 'Fast and minimal KinoPub streaming app for webOS TVs';
+    type = 'native'; // since 1.0.0
     sourceUrl = 'https://github.com/twttr/kpuppy';
   } else {
     title = appId;
@@ -91,7 +92,7 @@ for (const appId of appDirs) {
     manifest: {
       id: appId,
       version: version,
-      type: 'web',
+      type: type,
       title: title,
       appDescription: appDescription,
       iconUri: `${CONFIG.repoUrl}/apps/${appId}/largeIcon.png`,
